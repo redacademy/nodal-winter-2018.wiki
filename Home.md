@@ -1,6 +1,5 @@
 Welcome to the nodal-winter-2018 wiki!
 
-Welcome to the coyote-winter-2018 wiki!
 
 ## Simplified GIT Workflow
 
