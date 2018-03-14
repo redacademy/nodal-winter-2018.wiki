@@ -39,7 +39,8 @@ Welcome to the nodal-winter-2018 wiki!
 To update your pull request with changes, simply continue making commits in your feature branch. 
 
 *Do not squash these new commits* (Or, you'll end up with conflicts). Instead just push them to github as normal.
-- When you branch has been merged, remove your local feature branch.
+- When you branch has been merged, remove your local feature branch
+```git branch -d local-feature-branch```
 
 #### Solving Pull-Request Conflicts
 
